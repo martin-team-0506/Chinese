@@ -1,83 +1,83 @@
-/* 诗脉 · 第九批诗人的名句入口与人物卡
-   POEM_SOURCES：把新增作品的名句、篇名接入知识图谱，正文里点到即可弹出完整解读
-   PERSONS：为八位新诗人及与其生平密切相关的历史人物建档 */
+/* 詩脈 · 第九批詩人的名句入口與人物卡
+   POEM_SOURCES：把新增作品的名句、篇名接入知識圖譜，正文裡點到即可彈出完整解讀
+   PERSONS：為八位新詩人及與其生平密切相關的歷史人物建檔 */
 
 Object.assign(POEM_SOURCES, {
-  /* --- 摸鱼儿 · 雁丘词 --- */
-  '摸鱼儿 · 雁丘词': { work: 'yuanhaowen_yanqiuci' },
-  '摸鱼儿·雁丘词': { work: 'yuanhaowen_yanqiuci' },
-  '雁丘词': { work: 'yuanhaowen_yanqiuci' },
-  '问世间，情是何物，直教生死相许': { work: 'yuanhaowen_yanqiuci' },
-  '天南地北双飞客，老翅几回寒暑': { work: 'yuanhaowen_yanqiuci' },
-  '欢乐趣，离别苦，就中更有痴儿女': { work: 'yuanhaowen_yanqiuci' },
-  '渺万里层云，千山暮雪，只影向谁去': { work: 'yuanhaowen_yanqiuci' },
-  '千秋万古，为留待骚人，狂歌痛饮，来访雁丘处': { work: 'yuanhaowen_yanqiuci' },
+  /* --- 摸魚兒 · 雁丘詞 --- */
+  '摸魚兒 · 雁丘詞': { work: 'yuanhaowen_yanqiuci' },
+  '摸魚兒·雁丘詞': { work: 'yuanhaowen_yanqiuci' },
+  '雁丘詞': { work: 'yuanhaowen_yanqiuci' },
+  '問世間，情是何物，直教生死相許': { work: 'yuanhaowen_yanqiuci' },
+  '天南地北雙飛客，老翅幾回寒暑': { work: 'yuanhaowen_yanqiuci' },
+  '歡樂趣，離別苦，就中更有痴兒女': { work: 'yuanhaowen_yanqiuci' },
+  '渺萬里層雲，千山暮雪，隻影向誰去': { work: 'yuanhaowen_yanqiuci' },
+  '千秋萬古，為留待騷人，狂歌痛飲，來訪雁丘處': { work: 'yuanhaowen_yanqiuci' },
 
-  /* --- 同儿辈赋未开海棠 --- */
-  '同儿辈赋未开海棠': { work: 'yuanhaowen_haitang' },
-  '未开海棠': { work: 'yuanhaowen_haitang' },
-  '枝间新绿一重重，小蕾深藏数点红': { work: 'yuanhaowen_haitang' },
-  '爱惜芳心莫轻吐，且教桃李闹春风': { work: 'yuanhaowen_haitang' },
-  '爱惜芳心莫轻吐': { work: 'yuanhaowen_haitang' },
+  /* --- 同兒輩賦未開海棠 --- */
+  '同兒輩賦未開海棠': { work: 'yuanhaowen_haitang' },
+  '未開海棠': { work: 'yuanhaowen_haitang' },
+  '枝間新綠一重重，小蕾深藏數點紅': { work: 'yuanhaowen_haitang' },
+  '愛惜芳心莫輕吐，且教桃李鬧春風': { work: 'yuanhaowen_haitang' },
+  '愛惜芳心莫輕吐': { work: 'yuanhaowen_haitang' },
 
-  /* --- 岐阳三首 · 其二 --- */
-  '岐阳三首': { work: 'yuanhaowen_qiyang' },
-  '岐阳三首 · 其二': { work: 'yuanhaowen_qiyang' },
-  '岐阳三首·其二': { work: 'yuanhaowen_qiyang' },
-  '百二关河草不横，十年戎马暗秦京': { work: 'yuanhaowen_qiyang' },
-  '岐阳西望无来信，陇水东流闻哭声': { work: 'yuanhaowen_qiyang' },
-  '野蔓有情萦战骨，残阳何意照空城': { work: 'yuanhaowen_qiyang' },
-  '从谁细向苍苍问，争遣蚩尤作五兵': { work: 'yuanhaowen_qiyang' },
+  /* --- 岐陽三首 · 其二 --- */
+  '岐陽三首': { work: 'yuanhaowen_qiyang' },
+  '岐陽三首 · 其二': { work: 'yuanhaowen_qiyang' },
+  '岐陽三首·其二': { work: 'yuanhaowen_qiyang' },
+  '百二關河草不橫，十年戎馬暗秦京': { work: 'yuanhaowen_qiyang' },
+  '岐陽西望無來信，隴水東流聞哭聲': { work: 'yuanhaowen_qiyang' },
+  '野蔓有情縈戰骨，殘陽何意照空城': { work: 'yuanhaowen_qiyang' },
+  '從誰細向蒼蒼問，爭遣蚩尤作五兵': { work: 'yuanhaowen_qiyang' },
 
-  /* --- 论诗三十首 · 其四 --- */
-  '论诗三十首': { work: 'yuanhaowen_lunshi' },
-  '论诗三十首 · 其四': { work: 'yuanhaowen_lunshi' },
-  '论诗三十首·其四': { work: 'yuanhaowen_lunshi' },
-  '一语天然万古新，豪华落尽见真淳': { work: 'yuanhaowen_lunshi' },
-  '南窗白日羲皇上，未害渊明是晋人': { work: 'yuanhaowen_lunshi' },
+  /* --- 論詩三十首 · 其四 --- */
+  '論詩三十首': { work: 'yuanhaowen_lunshi' },
+  '論詩三十首 · 其四': { work: 'yuanhaowen_lunshi' },
+  '論詩三十首·其四': { work: 'yuanhaowen_lunshi' },
+  '一語天然萬古新，豪華落盡見真淳': { work: 'yuanhaowen_lunshi' },
+  '南窗白日羲皇上，未害淵明是晉人': { work: 'yuanhaowen_lunshi' },
 
-  /* --- 岳鄂王墓 --- */
-  '岳鄂王墓': { work: 'zhaomengfu_yueeyongmu' },
-  '鄂王坟上草离离，秋日荒凉石兽危': { work: 'zhaomengfu_yueeyongmu' },
-  '南渡君臣轻社稷，中原父老望旌旗': { work: 'zhaomengfu_yueeyongmu' },
+  /* --- 嶽鄂王墓 --- */
+  '嶽鄂王墓': { work: 'zhaomengfu_yueeyongmu' },
+  '鄂王墳上草離離，秋日荒涼石獸危': { work: 'zhaomengfu_yueeyongmu' },
+  '南渡君臣輕社稷，中原父老望旌旗': { work: 'zhaomengfu_yueeyongmu' },
   '英雄已死嗟何及，天下中分遂不支': { work: 'zhaomengfu_yueeyongmu' },
-  '莫向西湖歌此曲，水光山色不胜悲': { work: 'zhaomengfu_yueeyongmu' },
+  '莫向西湖歌此曲，水光山色不勝悲': { work: 'zhaomengfu_yueeyongmu' },
 
   /* --- 罪出 --- */
   '罪出': { work: 'zhaomengfu_zuichu' },
-  '在山为远志，出山为小草': { work: 'zhaomengfu_zuichu' },
-  '昔为水上鸥，今如笼中鸟': { work: 'zhaomengfu_zuichu' },
-  '病妻抱弱子，远去万里道': { work: 'zhaomengfu_zuichu' },
-  '骨肉生别离，丘垄缺拜扫': { work: 'zhaomengfu_zuichu' },
+  '在山為遠志，出山為小草': { work: 'zhaomengfu_zuichu' },
+  '昔為水上鷗，今如籠中鳥': { work: 'zhaomengfu_zuichu' },
+  '病妻抱弱子，遠去萬里道': { work: 'zhaomengfu_zuichu' },
+  '骨肉生別離，丘壟缺拜掃': { work: 'zhaomengfu_zuichu' },
 
-  /* --- 东城 --- */
-  '东城': { work: 'zhaomengfu_dongcheng' },
-  '野店桃花红粉姿，陌头杨柳绿烟丝': { work: 'zhaomengfu_dongcheng' },
-  '不因送客东城去，过却春光总不知': { work: 'zhaomengfu_dongcheng' },
+  /* --- 東城 --- */
+  '東城': { work: 'zhaomengfu_dongcheng' },
+  '野店桃花紅粉姿，陌頭楊柳綠菸絲': { work: 'zhaomengfu_dongcheng' },
+  '不因送客東城去，過卻春光總不知': { work: 'zhaomengfu_dongcheng' },
 
   /* --- 趵突泉 --- */
   '趵突泉': { work: 'zhaomengfu_baotuquan' },
-  '泺水发源天下无，平地涌出白玉壶': { work: 'zhaomengfu_baotuquan' },
-  '云雾润蒸华不注，波涛声震大明湖': { work: 'zhaomengfu_baotuquan' },
-  '时来泉上濯尘土，冰雪满怀清兴孤': { work: 'zhaomengfu_baotuquan' },
+  '濼水發源天下無，平地湧出白玉壺': { work: 'zhaomengfu_baotuquan' },
+  '雲霧潤蒸華不注，波濤聲震大明湖': { work: 'zhaomengfu_baotuquan' },
+  '時來泉上濯塵土，冰雪滿懷清興孤': { work: 'zhaomengfu_baotuquan' },
 
-  /* --- 满江红 · 金陵怀古 --- */
-  '满江红 · 金陵怀古': { work: 'sadula_manjianghong' },
-  '满江红·金陵怀古': { work: 'sadula_manjianghong' },
-  '六代豪华，春去也、更无消息': { work: 'sadula_manjianghong' },
-  '王谢堂前双燕子，乌衣巷口曾相识': { work: 'sadula_manjianghong' },
-  '听夜深、寂寞打孤城，春潮急': { work: 'sadula_manjianghong' },
-  '玉树歌残秋露冷，胭脂井坏寒螀泣': { work: 'sadula_manjianghong' },
-  '到如今、只有蒋山青，秦淮碧': { work: 'sadula_manjianghong' },
+  /* --- 滿江紅 · 金陵懷古 --- */
+  '滿江紅 · 金陵懷古': { work: 'sadula_manjianghong' },
+  '滿江紅·金陵懷古': { work: 'sadula_manjianghong' },
+  '六代豪華，春去也、更無消息': { work: 'sadula_manjianghong' },
+  '王謝堂前雙燕子，烏衣巷口曾相識': { work: 'sadula_manjianghong' },
+  '聽夜深、寂寞打孤城，春潮急': { work: 'sadula_manjianghong' },
+  '玉樹歌殘秋露冷，胭脂井壞寒螿泣': { work: 'sadula_manjianghong' },
+  '到如今、只有蔣山青，秦淮碧': { work: 'sadula_manjianghong' },
 
-  /* --- 百字令 · 登石头城 --- */
-  '百字令 · 登石头城': { work: 'sadula_baiziling' },
-  '百字令·登石头城': { work: 'sadula_baiziling' },
-  '登石头城': { work: 'sadula_baiziling' },
-  '石头城上，望天低吴楚，眼空无物': { work: 'sadula_baiziling' },
-  '指点六朝形胜地，惟有青山如壁': { work: 'sadula_baiziling' },
-  '一江南北，消磨多少豪杰': { work: 'sadula_baiziling' },
-  '伤心千古，秦淮一片明月': { work: 'sadula_baiziling' },
+  /* --- 百字令 · 登石頭城 --- */
+  '百字令 · 登石頭城': { work: 'sadula_baiziling' },
+  '百字令·登石頭城': { work: 'sadula_baiziling' },
+  '登石頭城': { work: 'sadula_baiziling' },
+  '石頭城上，望天低吳楚，眼空無物': { work: 'sadula_baiziling' },
+  '指點六朝形勝地，惟有青山如壁': { work: 'sadula_baiziling' },
+  '一江南北，消磨多少豪傑': { work: 'sadula_baiziling' },
+  '傷心千古，秦淮一片明月': { work: 'sadula_baiziling' },
 
   /* --- 上京即事五首 · 其三 --- */
   '上京即事': { work: 'sadula_shangjing' },
@@ -85,394 +85,394 @@ Object.assign(POEM_SOURCES, {
   '上京即事五首 · 其三': { work: 'sadula_shangjing' },
   '上京即事五首·其三': { work: 'sadula_shangjing' },
   '牛羊散漫落日下，野草生香乳酪甜': { work: 'sadula_shangjing' },
-  '卷地朔风沙似雪，家家行帐下毡帘': { work: 'sadula_shangjing' },
+  '卷地朔風沙似雪，家家行帳下氈簾': { work: 'sadula_shangjing' },
 
   /* --- 芙蓉曲 --- */
   '芙蓉曲': { work: 'sadula_furongqu' },
-  '秋江渺渺芙蓉芳，秋江女儿将断肠': { work: 'sadula_furongqu' },
-  '绛袍春浅护云暖，翠袖日暮迎风凉': { work: 'sadula_furongqu' },
-  '鲤鱼吹浪江波白，霜落洞庭飞木叶': { work: 'sadula_furongqu' },
-  '荡舟何处采莲人，爱惜芙蓉好颜色': { work: 'sadula_furongqu' },
+  '秋江渺渺芙蓉芳，秋江女兒將斷腸': { work: 'sadula_furongqu' },
+  '絳袍春淺護雲暖，翠袖日暮迎風涼': { work: 'sadula_furongqu' },
+  '鯉魚吹浪江波白，霜落洞庭飛木葉': { work: 'sadula_furongqu' },
+  '盪舟何處採蓮人，愛惜芙蓉好顏色': { work: 'sadula_furongqu' },
 
-  /* --- 天净沙 · 秋 --- */
-  '天净沙 · 秋': { work: 'baipu_tianjingsha_qiu' },
-  '天净沙·秋': { work: 'baipu_tianjingsha_qiu' },
-  '孤村落日残霞，轻烟老树寒鸦': { work: 'baipu_tianjingsha_qiu' },
-  '一点飞鸿影下': { work: 'baipu_tianjingsha_qiu' },
-  '青山绿水，白草红叶黄花': { work: 'baipu_tianjingsha_qiu' },
+  /* --- 天淨沙 · 秋 --- */
+  '天淨沙 · 秋': { work: 'baipu_tianjingsha_qiu' },
+  '天淨沙·秋': { work: 'baipu_tianjingsha_qiu' },
+  '孤村落日殘霞，輕煙老樹寒鴉': { work: 'baipu_tianjingsha_qiu' },
+  '一點飛鴻影下': { work: 'baipu_tianjingsha_qiu' },
+  '青山綠水，白草紅葉黃花': { work: 'baipu_tianjingsha_qiu' },
 
-  /* --- 天净沙 · 春 --- */
-  '天净沙 · 春': { work: 'baipu_tianjingsha_chun' },
-  '天净沙·春': { work: 'baipu_tianjingsha_chun' },
-  '春山暖日和风，阑干楼阁帘栊': { work: 'baipu_tianjingsha_chun' },
-  '啼莺舞燕，小桥流水飞红': { work: 'baipu_tianjingsha_chun' },
-  '小桥流水飞红': { work: 'baipu_tianjingsha_chun' },
+  /* --- 天淨沙 · 春 --- */
+  '天淨沙 · 春': { work: 'baipu_tianjingsha_chun' },
+  '天淨沙·春': { work: 'baipu_tianjingsha_chun' },
+  '春山暖日和風，闌干樓閣簾櫳': { work: 'baipu_tianjingsha_chun' },
+  '啼鶯舞燕，小橋流水飛紅': { work: 'baipu_tianjingsha_chun' },
+  '小橋流水飛紅': { work: 'baipu_tianjingsha_chun' },
 
-  /* --- 天净沙 · 冬 --- */
-  '天净沙 · 冬': { work: 'baipu_tianjingsha_dong' },
-  '天净沙·冬': { work: 'baipu_tianjingsha_dong' },
-  '一声画角谯门，半庭新月黄昏': { work: 'baipu_tianjingsha_dong' },
-  '竹篱茅舍，淡烟衰草孤村': { work: 'baipu_tianjingsha_dong' },
+  /* --- 天淨沙 · 冬 --- */
+  '天淨沙 · 冬': { work: 'baipu_tianjingsha_dong' },
+  '天淨沙·冬': { work: 'baipu_tianjingsha_dong' },
+  '一聲畫角譙門，半庭新月黃昏': { work: 'baipu_tianjingsha_dong' },
+  '竹籬茅舍，淡煙衰草孤村': { work: 'baipu_tianjingsha_dong' },
 
-  /* --- 沉醉东风 · 渔夫 --- */
-  '沉醉东风 · 渔夫': { work: 'baipu_chenzuidongfeng' },
-  '沉醉东风·渔夫': { work: 'baipu_chenzuidongfeng' },
-  '黄芦岸白蘋渡口，绿杨堤红蓼滩头': { work: 'baipu_chenzuidongfeng' },
-  '虽无刎颈交，却有忘机友': { work: 'baipu_chenzuidongfeng' },
-  '点秋江白鹭沙鸥': { work: 'baipu_chenzuidongfeng' },
-  '傲杀人间万户侯，不识字烟波钓叟': { work: 'baipu_chenzuidongfeng' },
+  /* --- 沉醉東風 · 漁夫 --- */
+  '沉醉東風 · 漁夫': { work: 'baipu_chenzuidongfeng' },
+  '沉醉東風·漁夫': { work: 'baipu_chenzuidongfeng' },
+  '黃蘆岸白蘋渡口，綠楊堤紅蓼灘頭': { work: 'baipu_chenzuidongfeng' },
+  '雖無刎頸交，卻有忘機友': { work: 'baipu_chenzuidongfeng' },
+  '點秋江白鷺沙鷗': { work: 'baipu_chenzuidongfeng' },
+  '傲殺人間萬戶侯，不識字煙波釣叟': { work: 'baipu_chenzuidongfeng' },
 
-  /* --- 寻胡隐君 --- */
-  '寻胡隐君': { work: 'gaoqi_xunhuyinjun' },
-  '渡水复渡水，看花还看花': { work: 'gaoqi_xunhuyinjun' },
-  '春风江上路，不觉到君家': { work: 'gaoqi_xunhuyinjun' },
+  /* --- 尋胡隱君 --- */
+  '尋胡隱君': { work: 'gaoqi_xunhuyinjun' },
+  '渡水復渡水，看花還看花': { work: 'gaoqi_xunhuyinjun' },
+  '春風江上路，不覺到君家': { work: 'gaoqi_xunhuyinjun' },
 
   /* --- 梅花九首 · 其一 --- */
   '梅花九首': { work: 'gaoqi_meihua' },
   '梅花九首 · 其一': { work: 'gaoqi_meihua' },
   '梅花九首·其一': { work: 'gaoqi_meihua' },
-  '琼姿只合在瑶台，谁向江南处处栽': { work: 'gaoqi_meihua' },
-  '雪满山中高士卧，月明林下美人来': { work: 'gaoqi_meihua' },
-  '寒依疏影萧萧竹，春掩残香漠漠苔': { work: 'gaoqi_meihua' },
-  '自去何郎无好咏，东风愁寂几回开': { work: 'gaoqi_meihua' },
+  '瓊姿只合在瑤臺，誰向江南處處栽': { work: 'gaoqi_meihua' },
+  '雪滿山中高士臥，月明林下美人來': { work: 'gaoqi_meihua' },
+  '寒依疏影蕭蕭竹，春掩殘香漠漠苔': { work: 'gaoqi_meihua' },
+  '自去何郎無好詠，東風愁寂幾回開': { work: 'gaoqi_meihua' },
 
-  /* --- 春暮西园 --- */
-  '春暮西园': { work: 'gaoqi_chunmu' },
-  '绿池芳草满晴波，春色都从雨里过': { work: 'gaoqi_chunmu' },
-  '知是人家花落尽，菜畦今日蝶来多': { work: 'gaoqi_chunmu' },
+  /* --- 春暮西園 --- */
+  '春暮西園': { work: 'gaoqi_chunmu' },
+  '綠池芳草滿晴波，春色都從雨裡過': { work: 'gaoqi_chunmu' },
+  '知是人家花落盡，菜畦今日蝶來多': { work: 'gaoqi_chunmu' },
 
-  /* --- 登金陵雨花台望大江 --- */
-  '登金陵雨花台望大江': { work: 'gaoqi_yuhuatai' },
-  '雨花台望大江': { work: 'gaoqi_yuhuatai' },
-  '大江来从万山中，山势尽与江流东': { work: 'gaoqi_yuhuatai' },
-  '钟山如龙独西上，欲破巨浪乘长风': { work: 'gaoqi_yuhuatai' },
-  '坐觉苍茫万古意，远自荒烟落日之中来': { work: 'gaoqi_yuhuatai' },
-  '从今四海永为家，不用长江限南北': { work: 'gaoqi_yuhuatai' },
+  /* --- 登金陵雨花臺望大江 --- */
+  '登金陵雨花臺望大江': { work: 'gaoqi_yuhuatai' },
+  '雨花臺望大江': { work: 'gaoqi_yuhuatai' },
+  '大江來從萬山中，山勢盡與江流東': { work: 'gaoqi_yuhuatai' },
+  '鐘山如龍獨西上，欲破巨浪乘長風': { work: 'gaoqi_yuhuatai' },
+  '坐覺蒼茫萬古意，遠自荒煙落日之中來': { work: 'gaoqi_yuhuatai' },
+  '從今四海永為家，不用長江限南北': { work: 'gaoqi_yuhuatai' },
 
   /* --- 桃花庵歌 --- */
   '桃花庵歌': { work: 'tangyin_taohuaan' },
-  '桃花坞里桃花庵，桃花庵下桃花仙': { work: 'tangyin_taohuaan' },
-  '桃花仙人种桃树，又摘桃花换酒钱': { work: 'tangyin_taohuaan' },
-  '但愿老死花酒间，不愿鞠躬车马前': { work: 'tangyin_taohuaan' },
-  '别人笑我太疯癫，我笑他人看不穿': { work: 'tangyin_taohuaan' },
-  '不见五陵豪杰墓，无花无酒锄作田': { work: 'tangyin_taohuaan' },
+  '桃花塢裡桃花庵，桃花庵下桃花仙': { work: 'tangyin_taohuaan' },
+  '桃花仙人種桃樹，又摘桃花換酒錢': { work: 'tangyin_taohuaan' },
+  '但願老死花酒間，不願鞠躬車馬前': { work: 'tangyin_taohuaan' },
+  '別人笑我太瘋癲，我笑他人看不穿': { work: 'tangyin_taohuaan' },
+  '不見五陵豪傑墓，無花無酒鋤作田': { work: 'tangyin_taohuaan' },
 
-  /* --- 一剪梅 · 雨打梨花深闭门 --- */
-  '一剪梅 · 雨打梨花深闭门': { work: 'tangyin_yijianmei' },
-  '一剪梅·雨打梨花深闭门': { work: 'tangyin_yijianmei' },
-  '雨打梨花深闭门': { work: 'tangyin_yijianmei' },
-  '雨打梨花深闭门，忘了青春，误了青春': { work: 'tangyin_yijianmei' },
-  '花下销魂，月下销魂': { work: 'tangyin_yijianmei' },
-  '晓看天色暮看云，行也思君，坐也思君': { work: 'tangyin_yijianmei' },
+  /* --- 一剪梅 · 雨打梨花深閉門 --- */
+  '一剪梅 · 雨打梨花深閉門': { work: 'tangyin_yijianmei' },
+  '一剪梅·雨打梨花深閉門': { work: 'tangyin_yijianmei' },
+  '雨打梨花深閉門': { work: 'tangyin_yijianmei' },
+  '雨打梨花深閉門，忘了青春，誤了青春': { work: 'tangyin_yijianmei' },
+  '花下銷魂，月下銷魂': { work: 'tangyin_yijianmei' },
+  '曉看天色暮看雲，行也思君，坐也思君': { work: 'tangyin_yijianmei' },
   '行也思君，坐也思君': { work: 'tangyin_yijianmei' },
 
-  /* --- 把酒对月歌 --- */
-  '把酒对月歌': { work: 'tangyin_bajiuduoyue' },
-  '今人犹歌李白诗，明月还如李白时': { work: 'tangyin_bajiuduoyue' },
-  '我愧虽无李白才，料应月不嫌我丑': { work: 'tangyin_bajiuduoyue' },
-  '我也不登天子船，我也不上长安眠': { work: 'tangyin_bajiuduoyue' },
-  '姑苏城外一茅屋，万树桃花月满天': { work: 'tangyin_bajiuduoyue' },
+  /* --- 把酒對月歌 --- */
+  '把酒對月歌': { work: 'tangyin_bajiuduoyue' },
+  '今人猶歌李白詩，明月還如李白時': { work: 'tangyin_bajiuduoyue' },
+  '我愧雖無李白才，料應月不嫌我醜': { work: 'tangyin_bajiuduoyue' },
+  '我也不登天子船，我也不上長安眠': { work: 'tangyin_bajiuduoyue' },
+  '姑蘇城外一茅屋，萬樹桃花月滿天': { work: 'tangyin_bajiuduoyue' },
 
-  /* --- 题秋风纨扇图 --- */
-  '题秋风纨扇图': { work: 'tangyin_wanshantu' },
-  '秋来纨扇合收藏，何事佳人重感伤': { work: 'tangyin_wanshantu' },
-  '请把世情详细看，大都谁不逐炎凉': { work: 'tangyin_wanshantu' },
+  /* --- 題秋風紈扇圖 --- */
+  '題秋風紈扇圖': { work: 'tangyin_wanshantu' },
+  '秋來紈扇合收藏，何事佳人重感傷': { work: 'tangyin_wanshantu' },
+  '請把世情詳細看，大都誰不逐炎涼': { work: 'tangyin_wanshantu' },
 
-  /* --- 临江仙 · 滚滚长江东逝水 --- */
-  '临江仙 · 滚滚长江东逝水': { work: 'yangshen_linjiangxian' },
-  '临江仙·滚滚长江东逝水': { work: 'yangshen_linjiangxian' },
-  '滚滚长江东逝水': { work: 'yangshen_linjiangxian' },
-  '滚滚长江东逝水，浪花淘尽英雄': { work: 'yangshen_linjiangxian' },
-  '是非成败转头空': { work: 'yangshen_linjiangxian' },
-  '青山依旧在，几度夕阳红': { work: 'yangshen_linjiangxian' },
-  '白发渔樵江渚上，惯看秋月春风': { work: 'yangshen_linjiangxian' },
-  '一壶浊酒喜相逢': { work: 'yangshen_linjiangxian' },
-  '古今多少事，都付笑谈中': { work: 'yangshen_linjiangxian' },
+  /* --- 臨江仙 · 滾滾長江東逝水 --- */
+  '臨江仙 · 滾滾長江東逝水': { work: 'yangshen_linjiangxian' },
+  '臨江仙·滾滾長江東逝水': { work: 'yangshen_linjiangxian' },
+  '滾滾長江東逝水': { work: 'yangshen_linjiangxian' },
+  '滾滾長江東逝水，浪花淘盡英雄': { work: 'yangshen_linjiangxian' },
+  '是非成敗轉頭空': { work: 'yangshen_linjiangxian' },
+  '青山依舊在，幾度夕陽紅': { work: 'yangshen_linjiangxian' },
+  '白髮漁樵江渚上，慣看秋月春風': { work: 'yangshen_linjiangxian' },
+  '一壺濁酒喜相逢': { work: 'yangshen_linjiangxian' },
+  '古今多少事，都付笑談中': { work: 'yangshen_linjiangxian' },
 
   /* --- 出郊 --- */
   '出郊': { work: 'yangshen_chujiao' },
-  '高田如楼梯，平田如棋局': { work: 'yangshen_chujiao' },
-  '白鹭忽飞来，点破秧针绿': { work: 'yangshen_chujiao' },
+  '高田如樓梯，平田如棋局': { work: 'yangshen_chujiao' },
+  '白鷺忽飛來，點破秧針綠': { work: 'yangshen_chujiao' },
 
   /* --- 宿金沙江 --- */
   '宿金沙江': { work: 'yangshen_sujinshajiang' },
-  '江声彻夜搅离愁，月色中天照幽独': { work: 'yangshen_sujinshajiang' },
-  '岂意飘零瘴海头，嘉陵回首转悠悠': { work: 'yangshen_sujinshajiang' },
-  '江声月色那堪说，肠断金沙万里楼': { work: 'yangshen_sujinshajiang' },
+  '江聲徹夜攪離愁，月色中天照幽獨': { work: 'yangshen_sujinshajiang' },
+  '豈意飄零瘴海頭，嘉陵回首轉悠悠': { work: 'yangshen_sujinshajiang' },
+  '江聲月色那堪說，腸斷金沙萬里樓': { work: 'yangshen_sujinshajiang' },
 
-  /* --- 别云间 --- */
-  '别云间': { work: 'xiawanchun_bieyunjian' },
-  '三年羁旅客，今日又南冠': { work: 'xiawanchun_bieyunjian' },
-  '无限山河泪，谁言天地宽': { work: 'xiawanchun_bieyunjian' },
-  '已知泉路近，欲别故乡难': { work: 'xiawanchun_bieyunjian' },
-  '毅魄归来日，灵旗空际看': { work: 'xiawanchun_bieyunjian' },
+  /* --- 別雲間 --- */
+  '別雲間': { work: 'xiawanchun_bieyunjian' },
+  '三年羈旅客，今日又南冠': { work: 'xiawanchun_bieyunjian' },
+  '無限山河淚，誰言天地寬': { work: 'xiawanchun_bieyunjian' },
+  '已知泉路近，欲別故鄉難': { work: 'xiawanchun_bieyunjian' },
+  '毅魄歸來日，靈旗空際看': { work: 'xiawanchun_bieyunjian' },
 
   /* --- 即事三首 · 其一 --- */
   '即事三首': { work: 'xiawanchun_jishi' },
   '即事三首 · 其一': { work: 'xiawanchun_jishi' },
   '即事三首·其一': { work: 'xiawanchun_jishi' },
-  '复楚情何极，亡秦气未平': { work: 'xiawanchun_jishi' },
-  '雄风清角劲，落日大旗明': { work: 'xiawanchun_jishi' },
-  '缟素酬家国，戈船决死生': { work: 'xiawanchun_jishi' },
-  '胡笳千古恨，一片月临城': { work: 'xiawanchun_jishi' },
+  '復楚情何極，亡秦氣未平': { work: 'xiawanchun_jishi' },
+  '雄風清角勁，落日大旗明': { work: 'xiawanchun_jishi' },
+  '縞素酬家國，戈船決死生': { work: 'xiawanchun_jishi' },
+  '胡笳千古恨，一片月臨城': { work: 'xiawanchun_jishi' },
 
-  /* --- 婆罗门引 · 春尽夜 --- */
-  '婆罗门引': { work: 'xiawanchun_poluomenyin' },
-  '春尽夜': { work: 'xiawanchun_poluomenyin' },
-  '婆罗门引 · 春尽夜': { work: 'xiawanchun_poluomenyin' },
-  '婆罗门引·春尽夜': { work: 'xiawanchun_poluomenyin' },
-  '晚鸦飞去，一枝花影送黄昏': { work: 'xiawanchun_poluomenyin' },
-  '春归不阻重门': { work: 'xiawanchun_poluomenyin' },
+  /* --- 婆羅門引 · 春盡夜 --- */
+  '婆羅門引': { work: 'xiawanchun_poluomenyin' },
+  '春盡夜': { work: 'xiawanchun_poluomenyin' },
+  '婆羅門引 · 春盡夜': { work: 'xiawanchun_poluomenyin' },
+  '婆羅門引·春盡夜': { work: 'xiawanchun_poluomenyin' },
+  '晚鴉飛去，一枝花影送黃昏': { work: 'xiawanchun_poluomenyin' },
+  '春歸不阻重門': { work: 'xiawanchun_poluomenyin' },
   '只有梧桐枝上，留得三分': { work: 'xiawanchun_poluomenyin' },
-  '多情皓魄，怕明宵、还照旧钗痕': { work: 'xiawanchun_poluomenyin' },
-  '登楼望、柳外销魂': { work: 'xiawanchun_poluomenyin' }
+  '多情皓魄，怕明宵、還照舊釵痕': { work: 'xiawanchun_poluomenyin' },
+  '登樓望、柳外銷魂': { work: 'xiawanchun_poluomenyin' }
 });
 
 PERSONS.push(
-  /* ===== 第九批诗人本人 ===== */
+  /* ===== 第九批詩人本人 ===== */
   {
-    id: 'yuanhaowen', name: '元好问', aliases: ['元遗山', '遗山', '裕之'],
-    dynasty: '金末元初', role: '金末元初文学家 · 史学家', poetId: 'yuanhaowen',
-    bio: '字裕之，号遗山，太原秀容（今山西忻州）人，北魏拓跋氏后裔。兴定五年（1221）进士，历内乡、镇平、南阳县令，官至尚书省左司员外郎。金亡不仕，编《中州集》《壬辰杂编》，以诗存史。诗词文冠绝金元之际，有《遗山集》《遗山乐府》。',
+    id: 'yuanhaowen', name: '元好問', aliases: ['元遺山', '遺山', '裕之'],
+    dynasty: '金末元初', role: '金末元初文學家 · 史學家', poetId: 'yuanhaowen',
+    bio: '字裕之，號遺山，太原秀容（今山西忻州）人，北魏拓跋氏後裔。興定五年（1221）進士，歷內鄉、鎮平、南陽縣令，官至尚書省左司員外郎。金亡不仕，編《中州集》《壬辰雜編》，以詩存史。詩詞文冠絕金元之際，有《遺山集》《遺山樂府》。',
     related: ['haotianting', 'zhaobingwen', 'cuili', 'hubilie', 'baipu']
   },
   {
-    id: 'zhaomengfu', name: '赵孟頫', aliases: ['赵子昂', '松雪道人', '赵松雪', '魏国公'],
-    dynasty: '宋末元初', role: '元代书画家 · 文学家', poetId: 'zhaomengfu',
-    bio: '字子昂，号松雪道人、鸥波，吴兴（今浙江湖州）人，宋太祖赵匡胤十一世孙。宋亡家居力学，至元二十三年（1286）被程钜夫荐入大都，官至翰林学士承旨、荣禄大夫，封魏国公，谥文敏。书法称「赵体」，画开元代文人画新风，诗文亦工，有《松雪斋文集》。',
+    id: 'zhaomengfu', name: '趙孟頫', aliases: ['趙子昂', '松雪道人', '趙松雪', '魏國公'],
+    dynasty: '宋末元初', role: '元代書畫家 · 文學家', poetId: 'zhaomengfu',
+    bio: '字子昂，號松雪道人、鷗波，吳興（今浙江湖州）人，宋太祖趙匡胤十一世孫。宋亡家居力學，至元二十三年（1286）被程鉅夫薦入大都，官至翰林學士承旨、榮祿大夫，封魏國公，諡文敏。書法稱「趙體」，畫開元代文人畫新風，詩文亦工，有《松雪齋文集》。',
     related: ['zhaokuangyin', 'chengjufu', 'hubilie', 'guandaosheng', 'yuefei']
   },
   {
-    id: 'sadula', name: '萨都剌', aliases: ['萨天锡', '直斋'],
-    dynasty: '元', role: '元代诗人 · 回回', poetId: 'sadula',
-    bio: '字天锡，号直斋，回回人，祖父、父两代以武功镇守云、代，遂居雁门（今山西代县）。泰定四年（1327）进士，授镇江录事司达鲁花赤，历江南诸道行御史台掾史、燕南河北道廉访司照磨等。诗词兼工，有《雁门集》。',
+    id: 'sadula', name: '薩都剌', aliases: ['薩天錫', '直齋'],
+    dynasty: '元', role: '元代詩人 · 回回', poetId: 'sadula',
+    bio: '字天錫，號直齋，回回人，祖父、父兩代以武功鎮守雲、代，遂居雁門（今山西代縣）。泰定四年（1327）進士，授鎮江錄事司達魯花赤，歷江南諸道行御史臺掾史、燕南河北道廉訪司照磨等。詩詞兼工，有《雁門集》。',
     related: ['zhaomengfu', 'mazhiyuan', 'guanhanqing']
   },
   {
-    id: 'baipu', name: '白朴', aliases: ['白仁甫', '兰谷'],
-    dynasty: '元', role: '元代戏曲家 · 词人 · 元曲四大家', poetId: 'baipu',
-    bio: '字仁甫，号兰谷，隩州（今山西河曲）人。父白华，金末官员。金亡时与母失散，由父执元好问携之北渡抚养。入元不仕，放浪山水，晚年寓金陵。作杂剧十六种，今存《梧桐雨》《墙头马上》等，散曲小令清丽，词有《天籁集》。',
+    id: 'baipu', name: '白樸', aliases: ['白仁甫', '蘭谷'],
+    dynasty: '元', role: '元代戲曲家 · 詞人 · 元曲四大家', poetId: 'baipu',
+    bio: '字仁甫，號蘭谷，隩州（今山西河曲）人。父白華，金末官員。金亡時與母失散，由父執元好問攜之北渡撫養。入元不仕，放浪山水，晚年寓金陵。作雜劇十六種，今存《梧桐雨》《牆頭馬上》等，散曲小令清麗，詞有《天籟集》。',
     related: ['baihua', 'yuanhaowen', 'shitianze', 'guanhanqing', 'mazhiyuan', 'zhengguangzu']
   },
   {
-    id: 'gaoqi', name: '高启', aliases: ['高季迪', '青丘子', '高太史'],
-    dynasty: '明', role: '明初诗人 · 吴中四杰', poetId: 'gaoqi',
-    bio: '字季迪，号槎轩、青丘子，长洲（今江苏苏州）人。元末隐居吴淞江畔青丘，与杨基、张羽、徐贲并称吴中四杰。洪武二年（1369）召修《元史》，授翰林院国史编修官，三年擢户部右侍郎，固辞归隐。洪武七年（1374）因魏观案作《上梁文》被腰斩，年三十九。有《高太史大全集》。',
+    id: 'gaoqi', name: '高啟', aliases: ['高季迪', '青丘子', '高太史'],
+    dynasty: '明', role: '明初詩人 · 吳中四傑', poetId: 'gaoqi',
+    bio: '字季迪，號槎軒、青丘子，長洲（今江蘇蘇州）人。元末隱居吳淞江畔青丘，與楊基、張羽、徐賁並稱吳中四傑。洪武二年（1369）召修《元史》，授翰林院國史編修官，三年擢戶部右侍郎，固辭歸隱。洪武七年（1374）因魏觀案作《上梁文》被腰斬，年三十九。有《高太史大全集》。',
     related: ['zhuyuanzhang', 'weiguan', 'yangji', 'zhangyu', 'xuben', 'songlian']
   },
   {
     id: 'tangyin', name: '唐寅', aliases: ['唐伯虎', '唐子畏', '六如居士', '桃花庵主'],
-    dynasty: '明', role: '明代画家 · 诗人 · 吴中四才子', poetId: 'tangyin',
-    bio: '字伯虎，一字子畏，号六如居士、桃花庵主，吴县（今江苏苏州）人。弘治十一年（1498）应天乡试第一，明年会试牵入科场案被黜。归吴筑桃花庵，卖画为生，与祝允明、文徵明、徐祯卿并称吴中四才子。画为明四家之一，有《六如居士集》。',
+    dynasty: '明', role: '明代畫家 · 詩人 · 吳中四才子', poetId: 'tangyin',
+    bio: '字伯虎，一字子畏，號六如居士、桃花庵主，吳縣（今江蘇蘇州）人。弘治十一年（1498）應天鄉試第一，明年會試牽入科場案被黜。歸吳築桃花庵，賣畫為生，與祝允明、文徵明、徐禎卿並稱吳中四才子。畫為明四家之一，有《六如居士集》。',
     related: ['zhuyunming', 'wenzhengming', 'xuzhenqing', 'xujing', 'chengminzheng', 'zhuchenhao']
   },
   {
-    id: 'yangshen', name: '杨慎', aliases: ['杨升庵', '升庵', '用修'],
-    dynasty: '明', role: '明代文学家 · 正德状元', poetId: 'yangshen',
-    bio: '字用修，号升庵，祖籍四川新都，生于京师。大学士杨廷和之子。正德六年（1511）殿试第一，授翰林修撰。嘉靖三年（1524）大礼议中伏左顺门哭谏，两受廷杖，谪戍云南永昌卫。在滇三十余年，著述四百余种，后人辑为《升庵集》。',
+    id: 'yangshen', name: '楊慎', aliases: ['楊升庵', '升庵', '用修'],
+    dynasty: '明', role: '明代文學家 · 正德狀元', poetId: 'yangshen',
+    bio: '字用修，號升庵，祖籍四川新都，生於京師。大學士楊廷和之子。正德六年（1511）殿試第一，授翰林修撰。嘉靖三年（1524）大禮議中伏左順門哭諫，兩受廷杖，謫戍雲南永昌衛。在滇三十餘年，著述四百餘種，後人輯為《升庵集》。',
     related: ['yangtinghe', 'zhuhoucong', 'zhangcong', 'huange']
   },
   {
-    id: 'xiawanchun', name: '夏完淳', aliases: ['夏存古', '存古', '小隐'],
-    dynasty: '明末', role: '明末抗清少年英雄 · 诗人', poetId: 'xiawanchun',
-    bio: '原名复，字存古，号小隐，松江府华亭县（今上海松江）人。父夏允彝为几社领袖。幼有神童之誉，师从陈子龙。顺治二年（1645）父殉国后，与陈子龙等继续奔走抗清。顺治四年（1647）被捕，解至南京，痛斥洪承畴，九月就义，年十七。有《南冠草》《续幸存录》。',
+    id: 'xiawanchun', name: '夏完淳', aliases: ['夏存古', '存古', '小隱'],
+    dynasty: '明末', role: '明末抗清少年英雄 · 詩人', poetId: 'xiawanchun',
+    bio: '原名復，字存古，號小隱，松江府華亭縣（今上海松江）人。父夏允彝為幾社領袖。幼有神童之譽，師從陳子龍。順治二年（1645）父殉國後，與陳子龍等繼續奔走抗清。順治四年（1647）被捕，解至南京，痛斥洪承疇，九月就義，年十七。有《南冠草》《續倖存錄》。',
     related: ['xiayunyi', 'chenzilong', 'hongchengchou', 'wuyi']
   },
 
-  /* ===== 元好问相关人物 ===== */
+  /* ===== 元好問相關人物 ===== */
   {
-    id: 'haotianting', name: '郝天挺', aliases: ['郝晋卿'],
-    dynasty: '金', role: '金代学者 · 元好问之师',
-    bio: '字晋卿，泽州陵川（今属山西）人。金代名儒，学问以经史为本，厌恶士子专攻科举程文，主张读书要识古人用心处。元好问十四岁从其学六年，深受其影响。元好问后来编其遗文，终身感念师恩。',
+    id: 'haotianting', name: '郝天挺', aliases: ['郝晉卿'],
+    dynasty: '金', role: '金代學者 · 元好問之師',
+    bio: '字晉卿，澤州陵川（今屬山西）人。金代名儒，學問以經史為本，厭惡士子專攻科舉程文，主張讀書要識古人用心處。元好問十四歲從其學六年，深受其影響。元好問後來編其遺文，終身感念師恩。',
     related: ['yuanhaowen']
   },
   {
-    id: 'zhaobingwen', name: '赵秉文', aliases: ['赵闲闲', '闲闲老人'],
-    dynasty: '金', role: '金代文学家 · 礼部尚书',
-    bio: '字周臣，号闲闲老人，磁州滏阳人。金章宗朝进士，官至礼部尚书、翰林学士承旨，主盟金代文坛数十年，诗文书画皆有名。他读元好问诗文而奇之，有「少陵以来无此作也」之称，延誉于朝。有《滏水集》。',
+    id: 'zhaobingwen', name: '趙秉文', aliases: ['趙閒閒', '閒閒老人'],
+    dynasty: '金', role: '金代文學家 · 禮部尚書',
+    bio: '字周臣，號閒閒老人，磁州滏陽人。金章宗朝進士，官至禮部尚書、翰林學士承旨，主盟金代文壇數十年，詩文書畫皆有名。他讀元好問詩文而奇之，有「少陵以來無此作也」之稱，延譽於朝。有《滏水集》。',
     related: ['yuanhaowen']
   },
   {
     id: 'cuili', name: '崔立',
-    dynasty: '金', role: '金末汴京守将 · 降蒙古',
-    bio: '金末为汴京西面元帅。天兴二年（1233）发动兵变，立梁王完颜从恪监国，旋以汴京降蒙古，被封为汴梁长官。次年为其部将所杀。史书记其杀宰相、叛降之事；元好问亦因被迫为其撰功德碑，负讥于后世。',
+    dynasty: '金', role: '金末汴京守將 · 降蒙古',
+    bio: '金末為汴京西面元帥。天興二年（1233）發動兵變，立梁王完顏從恪監國，旋以汴京降蒙古，被封為汴梁長官。次年為其部將所殺。史書記其殺宰相、叛降之事；元好問亦因被迫為其撰功德碑，負譏於後世。',
     related: ['yuanhaowen']
   },
   {
-    id: 'hubilie', name: '忽必烈', aliases: ['元世祖', '薛禅汗'],
-    dynasty: '元', role: '元朝开国皇帝',
-    bio: '成吉思汗之孙、拖雷第四子。1252年总兵漠南，1253年平大理，1260年即大汗位，1271年建国号大元，1279年灭南宋，统一全国。在位期间行汉法、重儒士、兴学校。元好问曾于漠南觐见建言文教，赵孟頫亦受其识拔。1294年卒。',
+    id: 'hubilie', name: '忽必烈', aliases: ['元世祖', '薛禪汗'],
+    dynasty: '元', role: '元朝開國皇帝',
+    bio: '成吉思汗之孫、拖雷第四子。1252年總兵漠南，1253年平大理，1260年即大汗位，1271年建國號大元，1279年滅南宋，統一全國。在位期間行漢法、重儒士、興學校。元好問曾於漠南覲見建言文教，趙孟頫亦受其識拔。1294年卒。',
     related: ['yuanhaowen', 'zhaomengfu', 'wentianxiang']
   },
 
-  /* ===== 赵孟頫相关人物 ===== */
+  /* ===== 趙孟頫相關人物 ===== */
   {
-    id: 'zhaokuangyin', name: '赵匡胤', aliases: ['宋太祖', '宋艺祖'],
-    dynasty: '北宋', role: '北宋开国皇帝',
-    bio: '涿州人，后周殿前都点检。960年陈桥兵变，黄袍加身，建立宋朝，结束五代分裂局面。在位十六年，重文抑武、杯酒释兵权，奠定宋代三百年文治规模。赵孟頫为其十一世孙。',
+    id: 'zhaokuangyin', name: '趙匡胤', aliases: ['宋太祖', '宋藝祖'],
+    dynasty: '北宋', role: '北宋開國皇帝',
+    bio: '涿州人，後周殿前都點檢。960年陳橋兵變，黃袍加身，建立宋朝，結束五代分裂局面。在位十六年，重文抑武、杯酒釋兵權，奠定宋代三百年文治規模。趙孟頫為其十一世孫。',
     related: ['zhaomengfu']
   },
   {
-    id: 'chengjufu', name: '程钜夫', aliases: ['程文海', '雪楼'],
-    dynasty: '元', role: '元代官员 · 江南访贤者',
-    bio: '字文海，号雪楼，建昌（今江西南城）人。元初名臣，为忽必烈所重。至元二十三年（1286）奉诏赴江南搜访遗逸，荐赵孟頫等二十余人入朝，是元初南北文治交流的关键人物。官至翰林学士承旨，有《雪楼集》。',
+    id: 'chengjufu', name: '程鉅夫', aliases: ['程文海', '雪樓'],
+    dynasty: '元', role: '元代官員 · 江南訪賢者',
+    bio: '字文海，號雪樓，建昌（今江西南城）人。元初名臣，為忽必烈所重。至元二十三年（1286）奉詔赴江南搜訪遺逸，薦趙孟頫等二十餘人入朝，是元初南北文治交流的關鍵人物。官至翰林學士承旨，有《雪樓集》。',
     related: ['zhaomengfu', 'hubilie']
   },
   {
-    id: 'guandaosheng', name: '管道昇', aliases: ['管仲姬', '管道升'],
-    dynasty: '元', role: '元代书画家 · 赵孟頫之妻',
-    bio: '字仲姬，湖州吴兴人。工书法，尤擅墨竹、梅花、兰草，笔意飞舞；词亦清新。嫁赵孟頫为妻，夫妇以书画相娱，唱和往来，相传有《我侬词》传世。延祐六年（1319）卒，追封魏国夫人。',
+    id: 'guandaosheng', name: '管道昇', aliases: ['管仲姬', '管道昇'],
+    dynasty: '元', role: '元代書畫家 · 趙孟頫之妻',
+    bio: '字仲姬，湖州吳興人。工書法，尤擅墨竹、梅花、蘭草，筆意飛舞；詞亦清新。嫁趙孟頫為妻，夫婦以書畫相娛，唱和往來，相傳有《我儂詞》傳世。延祐六年（1319）卒，追封魏國夫人。',
     related: ['zhaomengfu']
   },
 
-  /* ===== 萨都剌相关人物 ===== */
-  /* （萨都剌交游多不可考，未另立小传） */
+  /* ===== 薩都剌相關人物 ===== */
+  /* （薩都剌交遊多不可考，未另立小傳） */
 
-  /* ===== 白朴相关人物 ===== */
+  /* ===== 白樸相關人物 ===== */
   {
-    id: 'baihua', name: '白华',
-    dynasty: '金末元初', role: '金末官员 · 白朴之父',
-    bio: '隩州（今山西河曲）人。金末进士，官至枢密院判官，与元好问为文字挚友。金亡时被蒙古军北迁，后归真定。其子白朴七岁时遭乱与母失散，由元好问携之北渡，抚养成人。',
+    id: 'baihua', name: '白華',
+    dynasty: '金末元初', role: '金末官員 · 白樸之父',
+    bio: '隩州（今山西河曲）人。金末進士，官至樞密院判官，與元好問為文字摯友。金亡時被蒙古軍北遷，後歸真定。其子白樸七歲時遭亂與母失散，由元好問攜之北渡，撫養成人。',
     related: ['baipu', 'yuanhaowen']
   },
   {
-    id: 'shitianze', name: '史天泽', aliases: ['史润甫'],
-    dynasty: '元', role: '元初名将 · 真定万户',
-    bio: '字润甫，永清（今属河北）人。元初汉人世侯，袭兄职为真定万户，据守河北，统军南征，官至中书右丞相，封镇阳王。好贤礼士，重视文教，中统初曾荐白朴于朝，白朴力辞不就。',
+    id: 'shitianze', name: '史天澤', aliases: ['史潤甫'],
+    dynasty: '元', role: '元初名將 · 真定萬戶',
+    bio: '字潤甫，永清（今屬河北）人。元初漢人世侯，襲兄職為真定萬戶，據守河北，統軍南征，官至中書右丞相，封鎮陽王。好賢禮士，重視文教，中統初曾薦白樸於朝，白樸力辭不就。',
     related: ['baipu', 'hubilie']
   },
   {
-    id: 'zhengguangzu', name: '郑光祖', aliases: ['郑德辉'],
-    dynasty: '元', role: '元代杂剧作家 · 元曲四大家',
-    bio: '字德辉，平阳襄陵（今山西襄汾）人，以儒补杭州路吏。元代后期重要杂剧作家，代表作《倩女离魂》《王粲登楼》《翰林风月》等。后人以关汉卿、白朴、马致远、郑光祖并称元曲四大家，有《周公辅成王摄政》等作。',
+    id: 'zhengguangzu', name: '鄭光祖', aliases: ['鄭德輝'],
+    dynasty: '元', role: '元代雜劇作家 · 元曲四大家',
+    bio: '字德輝，平陽襄陵（今山西襄汾）人，以儒補杭州路吏。元代後期重要雜劇作家，代表作《倩女離魂》《王粲登樓》《翰林風月》等。後人以關漢卿、白樸、馬致遠、鄭光祖並稱元曲四大家，有《周公輔成王攝政》等作。',
     related: ['baipu', 'guanhanqing', 'mazhiyuan']
   },
 
-  /* ===== 高启相关人物 ===== */
+  /* ===== 高啟相關人物 ===== */
   {
     id: 'zhuyuanzhang', name: '朱元璋', aliases: ['明太祖', '洪武帝', '朱重八'],
-    dynasty: '明', role: '明朝开国皇帝',
-    bio: '濠州钟离（今安徽凤阳）人，出身贫寒，少时入皇觉寺为僧，后投红巾军，削平陈友谅、张士诚等群雄。1368年称帝于应天（今南京），国号明，年号洪武，同年北伐灭元。在位三十一年，严刑峻法，屡兴大狱。洪武七年魏观案，高启坐《上梁文》被诛。1398年卒。',
+    dynasty: '明', role: '明朝開國皇帝',
+    bio: '濠州鍾離（今安徽鳳陽）人，出身貧寒，少時入皇覺寺為僧，後投紅巾軍，削平陳友諒、張士誠等群雄。1368年稱帝於應天（今南京），國號明，年號洪武，同年北伐滅元。在位三十一年，嚴刑峻法，屢興大獄。洪武七年魏觀案，高啟坐《上梁文》被誅。1398年卒。',
     related: ['gaoqi', 'weiguan', 'songlian', 'zhangshicheng']
   },
   {
-    id: 'zhangshicheng', name: '张士诚',
-    dynasty: '元末', role: '元末据平江的割据群雄',
-    bio: '泰州盐户出身的运盐贩，至正十三年（1353）起兵高邮，后据有苏松杭嘉湖富庶之地，称诚王、吴王，都平江（今苏州）。与朱元璋久相攻战，至正二十七年（1367）平江城破被俘，被解至应天，自缢死。',
+    id: 'zhangshicheng', name: '張士誠',
+    dynasty: '元末', role: '元末據平江的割據群雄',
+    bio: '泰州鹽戶出身的運鹽販，至正十三年（1353）起兵高郵，後據有蘇松杭嘉湖富庶之地，稱誠王、吳王，都平江（今蘇州）。與朱元璋久相攻戰，至正二十七年（1367）平江城破被俘，被解至應天，自縊死。',
     related: ['gaoqi', 'weiguan', 'zhuyuanzhang']
   },
   {
-    id: 'weiguan', name: '魏观', aliases: ['魏杞山'],
-    dynasty: '明', role: '明初苏州知府',
-    bio: '字杞山，蒲圻人。明初以文名受知，洪武初出任苏州知府，兴学劝农，有政声。洪武七年（1374）在张士诚故宫旧址改建府治，被言官劾以「兴灭国」等罪，明太祖怒诛之；高启因作《上梁文》牵连被杀。',
+    id: 'weiguan', name: '魏觀', aliases: ['魏杞山'],
+    dynasty: '明', role: '明初蘇州知府',
+    bio: '字杞山，蒲圻人。明初以文名受知，洪武初出任蘇州知府，興學勸農，有政聲。洪武七年（1374）在張士誠故宮舊址改建府治，被言官劾以「興滅國」等罪，明太祖怒誅之；高啟因作《上梁文》牽連被殺。',
     related: ['gaoqi', 'zhuyuanzhang', 'zhangshicheng']
   },
   {
-    id: 'yangji', name: '杨基', aliases: ['杨孟载', '眉庵'],
-    dynasty: '明', role: '明初诗人 · 吴中四杰',
-    bio: '字孟载，号眉庵，祖籍嘉州（今四川乐山），生于吴中。元末入张士诚幕，明初官至山西按察使，后谪死。工诗，诗风清润，与高启、张羽、徐贲并称「吴中四杰」，有《眉庵集》。',
+    id: 'yangji', name: '楊基', aliases: ['楊孟載', '眉庵'],
+    dynasty: '明', role: '明初詩人 · 吳中四傑',
+    bio: '字孟載，號眉庵，祖籍嘉州（今四川樂山），生於吳中。元末入張士誠幕，明初官至山西按察使，後謫死。工詩，詩風清潤，與高啟、張羽、徐賁並稱「吳中四傑」，有《眉庵集》。',
     related: ['gaoqi', 'zhangyu', 'xuben']
   },
   {
-    id: 'zhangyu', name: '张羽', aliases: ['张来仪', '静居'],
-    dynasty: '明', role: '明初诗人 · 吴中四杰',
-    bio: '字来仪，号静居，浔阳人，后居吴中。元末为安定书院山长，明初征至京师，官太常司丞，后谪广东，坐事投江死。诗与高启、杨基、徐贲齐名，有《静居集》。',
+    id: 'zhangyu', name: '張羽', aliases: ['張來儀', '靜居'],
+    dynasty: '明', role: '明初詩人 · 吳中四傑',
+    bio: '字來儀，號靜居，潯陽人，後居吳中。元末為安定書院山長，明初征至京師，官太常司丞，後謫廣東，坐事投江死。詩與高啟、楊基、徐賁齊名，有《靜居集》。',
     related: ['gaoqi', 'yangji', 'xuben']
   },
   {
-    id: 'xuben', name: '徐贲', aliases: ['徐幼文'],
-    dynasty: '明', role: '明初诗人 · 吴中四杰',
-    bio: '字幼文，长洲（今江苏苏州）人。元末隐居，与高启、杨基、张羽号「吴中四杰」。洪武间官至河南左布政使，后下狱死。工诗善画，有《北郭集》。',
+    id: 'xuben', name: '徐賁', aliases: ['徐幼文'],
+    dynasty: '明', role: '明初詩人 · 吳中四傑',
+    bio: '字幼文，長洲（今江蘇蘇州）人。元末隱居，與高啟、楊基、張羽號「吳中四傑」。洪武間官至河南左布政使，後下獄死。工詩善畫，有《北郭集》。',
     related: ['gaoqi', 'yangji', 'zhangyu']
   },
 
-  /* ===== 唐寅相关人物 ===== */
+  /* ===== 唐寅相關人物 ===== */
   {
     id: 'zhuyunming', name: '祝允明', aliases: ['祝枝山', '祝希哲'],
-    dynasty: '明', role: '明代书法家 · 吴中四才子',
-    bio: '字希哲，号枝山，长洲（今江苏苏州）人。弘治五年举人，官兴宁知县、应天通判。工书法，狂草尤负盛名；诗文亦工。与唐寅、文徵明、徐祯卿并称「吴中四才子」，曾劝唐寅勤学，并为唐寅撰墓志铭。',
+    dynasty: '明', role: '明代書法家 · 吳中四才子',
+    bio: '字希哲，號枝山，長洲（今江蘇蘇州）人。弘治五年舉人，官興寧知縣、應天通判。工書法，狂草尤負盛名；詩文亦工。與唐寅、文徵明、徐禎卿並稱「吳中四才子」，曾勸唐寅勤學，併為唐寅撰墓誌銘。',
     related: ['tangyin', 'wenzhengming', 'xuzhenqing']
   },
   {
-    id: 'wenzhengming', name: '文徵明', aliases: ['文征明', '文衡山', '文待诏'],
-    dynasty: '明', role: '明代书画家 · 吴中四才子',
-    bio: '名壁，字徵明，号衡山居士，长洲（今江苏苏州）人。屡试不第，五十四岁以贡生授翰林待诏，三年辞归。与沈周、唐寅、仇英合称「明四家」，书画诗文俱精，与唐寅、祝允明、徐祯卿并称吴中四才子。',
+    id: 'wenzhengming', name: '文徵明', aliases: ['文徵明', '文衡山', '文待詔'],
+    dynasty: '明', role: '明代書畫家 · 吳中四才子',
+    bio: '名壁，字徵明，號衡山居士，長洲（今江蘇蘇州）人。屢試不第，五十四歲以貢生授翰林待詔，三年辭歸。與沈周、唐寅、仇英合稱「明四家」，書畫詩文俱精，與唐寅、祝允明、徐禎卿並稱吳中四才子。',
     related: ['tangyin', 'zhuyunming', 'xuzhenqing']
   },
   {
-    id: 'xuzhenqing', name: '徐祯卿', aliases: ['徐昌谷'],
-    dynasty: '明', role: '明代诗人 · 吴中四才子',
-    bio: '字昌谷，一字昌国，吴县人。弘治十八年进士，官大理寺左寺副。少时与唐寅、祝允明、文徵明号吴中四才子，后入京师，与李梦阳等并称「前七子」。诗清丽，有《迪功集》。',
+    id: 'xuzhenqing', name: '徐禎卿', aliases: ['徐昌谷'],
+    dynasty: '明', role: '明代詩人 · 吳中四才子',
+    bio: '字昌谷，一字昌國，吳縣人。弘治十八年進士，官大理寺左寺副。少時與唐寅、祝允明、文徵明號吳中四才子，後入京師，與李夢陽等並稱「前七子」。詩清麗，有《迪功集》。',
     related: ['tangyin', 'zhuyunming', 'wenzhengming']
   },
   {
-    id: 'xujing', name: '徐经',
-    dynasty: '明', role: '弘治科场案举子',
-    bio: '江阴（今属江苏）人，弘治十一年举人。次年赴京会试，因家富而多交游，被劾交通主考程敏政家人，牵连同行的唐寅，二人俱下狱被黜。后来郁郁而终，其曾孙徐霞客为明末著名旅行家。',
+    id: 'xujing', name: '徐經',
+    dynasty: '明', role: '弘治科場案舉子',
+    bio: '江陰（今屬江蘇）人，弘治十一年舉人。次年赴京會試，因家富而多交遊，被劾交通主考程敏政家人，牽連同行的唐寅，二人俱下獄被黜。後來鬱鬱而終，其曾孫徐霞客為明末著名旅行家。',
     related: ['tangyin', 'chengminzheng']
   },
   {
     id: 'chengminzheng', name: '程敏政', aliases: ['程篁墩'],
-    dynasty: '明', role: '弘治会试主考官 · 学者',
-    bio: '字克勤，号篁墩，徽州休宁人。成化二年进士，学问渊博，官至礼部右侍郎兼翰林学士。弘治十二年会试主考，被言官劾其鬻题于徐经，虽查无实据，仍被革职下狱，未几出狱后不久卒。有《篁墩文集》《明文衡》。',
+    dynasty: '明', role: '弘治會試主考官 · 學者',
+    bio: '字克勤，號篁墩，徽州休寧人。成化二年進士，學問淵博，官至禮部右侍郎兼翰林學士。弘治十二年會試主考，被言官劾其鬻題于徐經，雖查無實據，仍被革職下獄，未幾出獄後不久卒。有《篁墩文集》《明文衡》。',
     related: ['tangyin', 'xujing']
   },
   {
-    id: 'zhuchenhao', name: '朱宸濠', aliases: ['宁王', '宁王宸濠'],
-    dynasty: '明', role: '明代宁王 · 正德间起兵谋反',
-    bio: '明太祖朱元璋五世孙，宁王朱权后裔，居南昌。弘治中袭封宁王，广招亡命，蓄养势力。正德九年（1514）曾以重礼聘唐寅赴南昌，唐寅察其有异志，佯狂得归。正德十四年（1519）举兵反，攻下九江、南康，被官军击败，于樵舍被俘，解至通州伏诛。',
+    id: 'zhuchenhao', name: '朱宸濠', aliases: ['寧王', '寧王宸濠'],
+    dynasty: '明', role: '明代寧王 · 正德間起兵謀反',
+    bio: '明太祖朱元璋五世孫，寧王朱權後裔，居南昌。弘治中襲封寧王，廣招亡命，蓄養勢力。正德九年（1514）曾以重禮聘唐寅赴南昌，唐寅察其有異志，佯狂得歸。正德十四年（1519）舉兵反，攻下九江、南康，被官軍擊敗，於樵舍被俘，解至通州伏誅。',
     related: ['tangyin', 'zhuyuanzhang']
   },
 
-  /* ===== 杨慎相关人物 ===== */
+  /* ===== 楊慎相關人物 ===== */
   {
-    id: 'yangtinghe', name: '杨廷和', aliases: ['杨石斋'],
-    dynasty: '明', role: '明中期内阁首辅 · 杨慎之父',
-    bio: '字介夫，号石斋，四川新都人。成化十四年进士，历仕四朝，正德末以内阁首辅定策迎立世宗。嘉靖初因大礼议与世宗不合，去官归蜀，后削职为民。隆庆初复官，谥文忠。',
+    id: 'yangtinghe', name: '楊廷和', aliases: ['楊石齋'],
+    dynasty: '明', role: '明中期內閣首輔 · 楊慎之父',
+    bio: '字介夫，號石齋，四川新都人。成化十四年進士，歷仕四朝，正德末以內閣首輔定策迎立世宗。嘉靖初因大禮議與世宗不合，去官歸蜀，後削職為民。隆慶初復官，諡文忠。',
     related: ['yangshen', 'zhuhoucong']
   },
   {
     id: 'zhuhoucong', name: '朱厚熜', aliases: ['嘉靖帝', '明世宗'],
     dynasty: '明', role: '明朝第十一位皇帝',
-    bio: '明宪宗之孙、兴献王朱祐杬之子。正德十六年（1521）武宗驾崩无嗣，以藩王入继大统，改元嘉靖。即位后大礼议起，与杨廷和、杨慎父子冲突，廷杖谪戍群臣。在位四十五年，崇奉道教，晚年久不视朝。1567年卒。',
+    bio: '明憲宗之孫、興獻王朱祐杬之子。正德十六年（1521）武宗駕崩無嗣，以藩王入繼大統，改元嘉靖。即位後大禮議起，與楊廷和、楊慎父子衝突，廷杖謫戍群臣。在位四十五年，崇奉道教，晚年久不視朝。1567年卒。',
     related: ['yangshen', 'yangtinghe', 'zhangcong']
   },
   {
-    id: 'zhangcong', name: '张璁', aliases: ['张孚敬', '张罗峰'],
-    dynasty: '明', role: '嘉靖朝内阁首辅 · 大礼议支持者',
-    bio: '字秉用，后赐名孚敬，号罗峰，浙江永嘉人。正德十六年进士。大礼议中上疏支持世宗尊崇生父，与桂萼同为世宗倚重，累官至内阁首辅。嘉靖间一度罢归，后复起，卒谥文忠。',
+    id: 'zhangcong', name: '張璁', aliases: ['張孚敬', '張羅峰'],
+    dynasty: '明', role: '嘉靖朝內閣首輔 · 大禮議支持者',
+    bio: '字秉用，後賜名孚敬，號羅峰，浙江永嘉人。正德十六年進士。大禮議中上疏支持世宗尊崇生父，與桂萼同為世宗倚重，累官至內閣首輔。嘉靖間一度罷歸，後復起，卒諡文忠。',
     related: ['yangshen', 'zhuhoucong']
   },
   {
-    id: 'huange', name: '黄峨',
-    dynasty: '明', role: '明代女词曲家 · 杨慎之妻',
-    bio: '四川遂宁人，工诗词、散曲，是明代少有的女曲家。杨慎继室。杨慎谪戍云南三十余年，夫妇长期分居，往返诗词唱和，笔下多写离思别绪，词情凄婉。后人辑有《黄夫人乐府》。',
+    id: 'huange', name: '黃峨',
+    dynasty: '明', role: '明代女詞曲家 · 楊慎之妻',
+    bio: '四川遂寧人，工詩詞、散曲，是明代少有的女曲家。楊慎繼室。楊慎謫戍雲南三十餘年，夫婦長期分居，往返詩詞唱和，筆下多寫離思別緒，詞情悽婉。後人輯有《黃夫人樂府》。',
     related: ['yangshen']
   },
 
-  /* ===== 夏完淳相关人物 ===== */
+  /* ===== 夏完淳相關人物 ===== */
   {
     id: 'xiayunyi', name: '夏允彝', aliases: ['夏彝仲', '瑗公'],
-    dynasty: '明末', role: '明末几社领袖 · 夏完淳之父',
-    bio: '字彝仲，号瑗公，松江华亭（今上海松江）人。崇祯十年进士，官福建长乐知县。明末组织几社，与陈子龙并称「陈夏」。清军下江南，组织松江义军抵抗，兵败投水殉国。有《幸存录》。',
+    dynasty: '明末', role: '明末幾社領袖 · 夏完淳之父',
+    bio: '字彝仲，號瑗公，松江華亭（今上海松江）人。崇禎十年進士，官福建長樂知縣。明末組織幾社，與陳子龍並稱「陳夏」。清軍下江南，組織松江義軍抵抗，兵敗投水殉國。有《倖存錄》。',
     related: ['xiawanchun', 'chenzilong']
   },
   {
-    id: 'chenzilong', name: '陈子龙', aliases: ['陈卧子', '大樽'],
-    dynasty: '明末', role: '明末文学家 · 抗清志士',
-    bio: '字卧子，号大樽，松江华亭人。崇祯十年进士，官兵科给事中。明末几社领袖，诗文词皆工，词开云间一派。南京陷落后，在松江、太湖一带联络抗清，事败被执，押解途中投水死。有《湘真阁稿》《安雅堂稿》。',
+    id: 'chenzilong', name: '陳子龍', aliases: ['陳臥子', '大樽'],
+    dynasty: '明末', role: '明末文學家 · 抗清志士',
+    bio: '字臥子，號大樽，松江華亭人。崇禎十年進士，官兵科給事中。明末幾社領袖，詩文詞皆工，詞開雲間一派。南京陷落後，在松江、太湖一帶聯絡抗清，事敗被執，押解途中投水死。有《湘真閣稿》《安雅堂稿》。',
     related: ['xiawanchun', 'xiayunyi', 'wuyi']
   },
   {
-    id: 'hongchengchou', name: '洪承畴', aliases: ['洪亨九', '洪彦演'],
+    id: 'hongchengchou', name: '洪承疇', aliases: ['洪亨九', '洪彥演'],
     dynasty: '明末清初', role: '明末降清重臣',
-    bio: '字彦演，号亨九，福建南安人。明万历四十四年进士，官至蓟辽总督。崇祯十四年松锦之战兵败被俘，降清。入清后官至武英殿大学士，经略江南军务，顺治间总督湖广等省。曾亲自审讯夏完淳，被其当面痛斥。卒谥文襄。',
+    bio: '字彥演，號亨九，福建南安人。明萬曆四十四年進士，官至薊遼總督。崇禎十四年松錦之戰兵敗被俘，降清。入清後官至武英殿大學士，經略江南軍務，順治間總督湖廣等省。曾親自審訊夏完淳，被其當面痛斥。卒諡文襄。',
     related: ['xiawanchun']
   },
   {
-    id: 'wuyi', name: '吴易', aliases: ['吴日生'],
-    dynasty: '明末', role: '明末太湖抗清义军首领',
-    bio: '字日生，吴江人。崇祯十六年进士。清军下江南后，吴易与孙兆奎等于太湖起兵抗清，据吴江，号「孙吴军」，一度收复吴江、嘉善等地。顺治三年（1646）兵败被执，遇害于杭州。夏完淳曾与之联络抗清。',
+    id: 'wuyi', name: '吳易', aliases: ['吳日生'],
+    dynasty: '明末', role: '明末太湖抗清義軍首領',
+    bio: '字日生，吳江人。崇禎十六年進士。清軍下江南後，吳易與孫兆奎等於太湖起兵抗清，據吳江，號「孫吳軍」，一度收復吳江、嘉善等地。順治三年（1646）兵敗被執，遇害於杭州。夏完淳曾與之聯絡抗清。',
     related: ['xiawanchun', 'chenzilong']
   }
 );

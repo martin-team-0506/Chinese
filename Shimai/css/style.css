@@ -1,4 +1,4 @@
-/* ============ 诗脉 · 视觉系统 ============ */
+/* ============ 詩脈 · 視覺系統 ============ */
 :root{
   --paper:#f7f3ea;
   --paper-2:#fbf9f3;
@@ -15,8 +15,8 @@
   --gold-soft:#f2ead6;
   --shadow:0 10px 40px rgba(60,45,25,.07);
   --shadow-sm:0 3px 14px rgba(60,45,25,.06);
-  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
-  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU","Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -34,7 +34,7 @@ a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-/* ============ 顶部 ============ */
+/* ============ 頂部 ============ */
 .site-header{
   position:sticky;top:0;z-index:50;
   background:rgba(247,243,234,.92);
@@ -91,7 +91,7 @@ button{font-family:inherit;cursor:pointer}
 .back-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-3);margin-bottom:24px}
 .back-link:hover{color:var(--cinnabar)}
 
-/* ============ 首页 Hero ============ */
+/* ============ 首頁 Hero ============ */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft)}
 .hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:84px 0 78px}
 .hero-text .eyebrow{margin-bottom:20px}
@@ -121,7 +121,7 @@ button{font-family:inherit;cursor:pointer}
 .entry-arrow{position:absolute;right:24px;bottom:24px;font-size:20px;color:var(--line);transition:all .22s}
 .entry-card:hover .entry-arrow{color:var(--cinnabar);transform:translateX(4px)}
 
-/* ============ 诗人卡 ============ */
+/* ============ 詩人卡 ============ */
 .poet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .poet-card{
   position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;
@@ -138,7 +138,7 @@ button{font-family:inherit;cursor:pointer}
 .poet-card-foot .year{font-size:12px;color:var(--ink-3)}
 .poet-card-foot .more{font-size:13px;color:var(--cinnabar)}
 
-/* ============ 时代卡 ============ */
+/* ============ 時代卡 ============ */
 .era-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
 .era-card{border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--paper-2);transition:all .22s}
 .era-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
@@ -185,7 +185,7 @@ button{font-family:inherit;cursor:pointer}
 .work-card-foot{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line-soft)}
 .empty{padding:60px 20px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:12px}
 
-/* ============ 诗人生平页 ============ */
+/* ============ 詩人生平頁 ============ */
 .poet-hero{border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .poet-hero-inner{display:grid;grid-template-columns:1fr 300px;gap:40px;padding:60px 0 52px;align-items:center}
 .poet-hero-name{font-family:var(--serif);font-size:clamp(42px,7vw,64px);font-weight:700;line-height:1.1}
@@ -222,9 +222,9 @@ button{font-family:inherit;cursor:pointer}
   border:1px solid transparent;transition:all .16s;
 }
 .work-pill:hover{background:var(--cinnabar);color:#fff;transform:translateX(2px)}
-.work-pill::before{content:"诗";font-family:var(--sans);font-size:10px;opacity:.7}
+.work-pill::before{content:"詩";font-family:var(--sans);font-size:10px;opacity:.7}
 
-/* ============ 作品详情页 ============ */
+/* ============ 作品詳情頁 ============ */
 .work-detail{max-width:860px;margin:0 auto}
 .detail-hero{text-align:center;padding:56px 0 40px;border-bottom:1px solid var(--line)}
 .detail-kicker{font-size:13px;color:var(--ink-3);margin-bottom:14px}
@@ -245,7 +245,7 @@ button{font-family:inherit;cursor:pointer}
   padding:34px 30px;text-align:center;
 }
 .poem-line{font-family:var(--serif);font-size:clamp(17px,2.6vw,21px);line-height:2.05;letter-spacing:.06em;color:var(--ink)}
-/* 完整原文中的传诵名句：淡金底＋细金线，不遮字、不改字号 */
+/* 完整原文中的傳誦名句：淡金底＋細金線，不遮字、不改字號 */
 .poem-line mark.famous,.ep-lines mark.famous{
   background:linear-gradient(transparent 14%,rgba(154,123,63,.16) 14%,rgba(154,123,63,.16) 90%,transparent 90%);
   color:var(--ink);font-weight:600;padding:0 2px;border-radius:2px;
@@ -271,7 +271,7 @@ button{font-family:inherit;cursor:pointer}
 .next-work-title{font-family:var(--serif);font-size:18px;font-weight:700}
 .next-work-sub{font-size:12px;color:var(--ink-3);margin-top:4px}
 
-/* ============ 装饰插画 ============ */
+/* ============ 裝飾插畫 ============ */
 .ink-art{width:100%;height:100%}
 .poet-hero-art .ink-art{width:100%;height:100%}
 .about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
@@ -280,7 +280,7 @@ button{font-family:inherit;cursor:pointer}
 .about-card h3{font-family:var(--serif);font-size:19px;margin-bottom:10px}
 .about-card p{font-size:14px;color:var(--ink-2);line-height:1.9}
 
-/* ============ 右侧作品抽屉 ============ */
+/* ============ 右側作品抽屜 ============ */
 .drawer-overlay{
   position:fixed;inset:0;background:rgba(34,32,28,.42);z-index:80;
   opacity:0;visibility:hidden;transition:opacity .28s,visibility .28s;
@@ -341,7 +341,7 @@ button{font-family:inherit;cursor:pointer}
   .d-notes{grid-template-columns:1fr}
 }
 
-/* ============ 正文实体：诗句 / 人物（知识图谱） ============ */
+/* ============ 正文實體：詩句 / 人物（知識圖譜） ============ */
 .entity{
   display:inline;border:none;background:none;padding:0;margin:0;cursor:pointer;
   font:inherit;line-height:inherit;letter-spacing:inherit;
@@ -359,11 +359,11 @@ button{font-family:inherit;cursor:pointer}
 }
 .ent-person:hover{background:var(--jade-soft);border-bottom-style:solid}
 .entity:focus-visible{outline:2px solid var(--cinnabar);outline-offset:2px;border-radius:2px}
-/* 抽屉正文里的实体对比度增强 */
+/* 抽屜正文裡的實體對比度增強 */
 .drawer .ent-poem{color:var(--cinnabar)}
 .drawer .ent-person{color:var(--jade)}
 
-/* 实体弹窗卡（诗词出处 / 人物简介） */
+/* 實體彈窗卡（詩詞出處 / 人物簡介） */
 .ep-meta{font-size:13px;color:var(--ink-3);font-family:var(--sans)}
 .ep-lines{
   font-family:var(--serif);font-size:18px;line-height:2.15;color:var(--ink);
@@ -402,7 +402,7 @@ button{font-family:inherit;cursor:pointer}
   .ep-lines{font-size:16px;padding:18px 14px}
 }
 
-/* ============ 页脚 ============ */
+/* ============ 頁腳 ============ */
 .site-footer{border-top:1px solid var(--line);background:var(--paper-2);margin-top:40px}
 .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:36px 24px;flex-wrap:wrap}
 .footer-brand{display:flex;align-items:center;gap:12px}
@@ -411,7 +411,7 @@ button{font-family:inherit;cursor:pointer}
 .footer-meta{font-size:12px;color:var(--ink-3)}
 .footer-meta .dot{margin:0 8px}
 
-/* ============ 响应式 ============ */
+/* ============ 響應式 ============ */
 @media (max-width:860px){
   .hero-inner{grid-template-columns:1fr;padding:60px 0 50px}
   .hero-art{max-width:460px;min-height:auto}
@@ -419,7 +419,7 @@ button{font-family:inherit;cursor:pointer}
   .poet-hero-art{max-width:420px}
   .brand-sub{display:none}
 }
-@media (max-width:680px){
+@media (max-width:960px){
   .wrap{padding:0 18px}
   .header-inner{height:62px}
   .brand-name{font-size:20px}
@@ -447,3 +447,21 @@ button{font-family:inherit;cursor:pointer}
   .detail-section{padding:28px 0}
   .footer-inner{flex-direction:column;align-items:flex-start}
 }
+.tw{padding-block:48px 80px;line-height:1.8;color:var(--ink-2)}
+.tw h1,.tw h2,.tw h3,.tw blockquote{font-family:var(--serif);color:var(--ink);line-height:1.55}
+.tw h1{font-size:clamp(32px,5vw,50px)}
+.tw h2{font-size:23px}.tw h3{font-size:21px}.tw small,.tw a,.tw summary{color:#903129;font-weight:600}
+.tw p{margin:10px 0}.tw details{border-bottom:1px solid var(--line);padding:14px 0}.tw summary{cursor:pointer}
+.twhead,.twlinks{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;margin-top:30px}
+.twlinks{justify-content:flex-start;margin-top:16px}.twlinks button:not(.btn){background:none;color:#315f54;font-size:16px;padding:7px 0;border:0}
+.twgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.tw article,.choices button{border:1px solid var(--line);border-radius:14px;background:var(--paper-2);padding:22px}
+.tw article{display:flex;flex-direction:column}.tw article .twlinks{margin-top:auto;padding-top:12px}
+.exam{max-width:820px}.exam progress{width:100%;height:7px;accent-color:var(--jade)}
+.exam blockquote{background:var(--jade-soft);border-left:4px solid var(--jade);padding:18px 22px;font-size:21px;margin:18px 0 24px;line-height:1.9}
+.exam cite{display:block;font:normal 15px var(--sans);text-align:right;color:#365c52;margin-top:10px}
+.choices{display:grid;gap:10px;margin:20px 0}.choices button{text-align:left;display:flex;gap:16px;padding:14px 18px;color:var(--ink);font-size:17px;line-height:1.6}
+.choices button:hover:enabled,.choices .yes{border-color:var(--jade);background:var(--jade-soft)}.choices .no{background:var(--cinnabar-soft);border-color:var(--cinnabar)}.choices button:disabled{cursor:default;opacity:1}
+.tw :focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+@media(max-width:1120px){.brand-sub{display:none}}
+@media(max-width:700px){.twgrid{grid-template-columns:1fr}.tw{padding-block:28px 60px}.exam blockquote{font-size:18px;padding:14px}.tw h2{font-size:20px}.tw article{padding:16px}}
